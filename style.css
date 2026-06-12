@@ -1,0 +1,194 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#ffffff;
+    color:#000;
+}
+
+/* Cabeçalho */
+header{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+/* Nome central */
+.nome{
+    font-size:4rem;
+    font-weight:bold;
+}
+
+/* Menu Hambúrguer */
+.menu-btn{
+    position:absolute;
+    top:20px;
+    right:20px;
+    cursor:pointer;
+    z-index:1000;
+}
+
+.menu-btn div{
+    width:35px;
+    height:4px;
+    background:#000;
+    margin:6px;
+    border-radius:5px;
+}
+
+/* Menu lateral */
+.menu{
+    position:fixed;
+    top:0;
+    right:-250px;
+    width:250px;
+    height:100%;
+    background:#fff;
+    transition:0.3s;
+    padding-top:80px;
+}
+
+.menu a{
+    display:block;
+    color:#000;
+    text-decoration:none;
+    padding:20px;
+    font-size:1.2rem;
+}
+
+.menu a:hover{
+    background:#000;
+    color:#fff;
+}
+
+.menu.active{
+    right:0;
+}
+
+/* Separador */
+hr{
+    width:80%;
+    margin:50px auto;
+    border:1px solid #444;
+}
+
+/* Sobre Mim */
+.sobre{
+    max-width:800px;
+    margin:auto;
+    padding:50px 20px;
+    text-align:center;
+}
+
+.sobre h2{
+    margin-bottom:20px;
+    font-size:2rem;
+}
+
+.sobre p{
+    line-height:1.8;
+    color:#000;
+}
+
+/* Redes sociais */
+.social{
+    position:absolute;
+    top:55%;
+    display:flex;
+    gap:15px;
+}
+
+.social a{
+    color:#000;
+    text-decoration:none;
+}
+
+.social i{
+    font-size:15px;
+}
+
+.top-header{
+    width:100%;
+    background:#f5f5f5;
+    color:#333;
+    text-align:center;
+    padding:10px;
+    font-size:14px;
+    border-bottom:1px solid #ddd;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:999;
+}
+
+/* Empurra o conteúdo para baixo */
+header{
+    margin-top:40px;
+}
+
+/* Container Sobre Mim */
+.card-sobre{
+    max-width:800px;
+    margin:auto;
+    padding:40px;
+    background:linear-gradient(
+        145deg,
+        #0f2747,
+        #183c6b,
+        #0a1d35
+    );
+    border-radius:20px;
+
+    color:white;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,0.3),
+    inset 1px 1px 5px rgba(255,255,255,0.1);
+
+    position:relative;
+}
+
+.card-sobre h2{
+    margin-bottom:20px;
+}
+
+.card-sobre p{
+    color:#e6e6e6;
+    line-height:1.8;
+}
+
+/* Botão circular LinkedIn */
+.linkedin-btn{
+    width:55px;
+    height:55px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#0077b5;
+
+    margin:30px auto 0;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.linkedin-btn i{
+    color:white;
+    font-size:24px;
+}
+
+.linkedin-btn:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 20px rgba(0,119,181,.6);
+}

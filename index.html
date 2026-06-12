@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu Portfólio</title>
+
+  <!-- CSS externo -->
+    <link rel="stylesheet" href="style.css">
+
+
+<div class="top-header">
+    <span id="dataHora"></span>
+</div>
+
+<script>
+function atualizarDataHora(){
+
+    const agora = new Date();
+
+    const dias = [
+        "Domingo",
+        "Segunda-feira",
+        "Terça-feira",
+        "Quarta-feira",
+        "Quinta-feira",
+        "Sexta-feira",
+        "Sábado"
+    ];
+
+    const diaSemana = dias[agora.getDay()];
+
+    const dia = String(agora.getDate()).padStart(2,'0');
+    const mes = String(agora.getMonth()+1).padStart(2,'0');
+    const ano = agora.getFullYear();
+
+    const hora = String(agora.getHours()).padStart(2,'0');
+    const minuto = String(agora.getMinutes()).padStart(2,'0');
+    const segundo = String(agora.getSeconds()).padStart(2,'0');
+
+    document.getElementById("dataHora").innerHTML =
+        `${diaSemana} | ${dia}/${mes}/${ano} | ${hora}:${minuto}:${segundo}`;
+}
+
+setInterval(atualizarDataHora, 1000);
+atualizarDataHora();
+</script>
+
+<body>
+
+<header>
+
+    <div class="menu-btn" onclick="toggleMenu()">
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+
+    <h1 class="nome">YGOR MÜLLER</h1>
+
+    <div class="social">
+
+        <a href="https://instagram.com/seuusuario" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="https://facebook.com/seuusuario" target="_blank">
+            <i class="fa-brands fa-facebook"></i>
+        </a>
+
+        <a href="https://linkedin.com/in/seuusuario" target="_blank">
+            <i class="fa-brands fa-linkedin"></i>
+        </a>
+
+    </div>
+
+</header>
+
+<nav class="menu" id="menu">
+    <a href="https://github.com/developerudra/Agendador-de-tarefas">Projeto 1</a>
+    <a href="https://github.com/developerudra/Registro-Click">Projeto 2</a>
+    <a href="https://github.com/developerudra/jogo-da-velha">Projeto 3</a>
+</nav>
+
+<hr>
+
+<section class="sobre">
+    <div class="card-sobre"
+    <h2>Sobre Mim</h2>
+    <p>
+        Olá! Sou desenvolvedor e apaixonado por tecnologia.
+        Este é meu portfólio onde apresento meus projetos,
+        habilidades e experiências na área de programação.
+    </p>
+
+     <a href="https://linkedin.com/in/seuusuario" target="_blank" class="linkedin-btn">
+            <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+    </div>
+</section>
+
+<script>
+function toggleMenu(){
+    document.getElementById("menu").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
